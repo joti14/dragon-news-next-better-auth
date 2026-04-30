@@ -1,5 +1,6 @@
 import { Montserrat, Poppins } from "next/font/google";
 import "./globals.css";
+import ToastProvider from "@/components/ToastProvider";
 ;
 
 const poppins = Poppins({
@@ -28,7 +29,7 @@ export default function RootLayout({ children }) {
     >
       <body className={`${poppins.className} min-h-full flex flex-col`}>
         
-        <main>{children}</main>
+        <ToastProvider>{children}</ToastProvider>
       </body>
     </html>
   );
